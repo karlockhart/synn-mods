@@ -5,10 +5,10 @@
       "id": "CompanionWorkbench",
       "name": "Companion Workbench",
       "description": "Required by every pet below. A crafting bench just for pet items, made at the basic Wooden Workbench (Wood x15, Copper Bar x5, Fiber x10).",
-      "version": "1.1.0",
-      "url": "https://github.com/karlockhart/synn-mods/releases/download/corekeeper-CompanionWorkbench-v1.1.0/CompanionWorkbench-1.1.0.zip",
-      "sha256": "1c6acb795c0929d735bf28f4a9f283f1530482fa1a869e9146a77490ee23c38f",
-      "size": 71718,
+      "version": "1.2.0",
+      "url": "https://github.com/karlockhart/synn-mods/releases/download/corekeeper-CompanionWorkbench-v1.2.0/CompanionWorkbench-1.2.0.zip",
+      "sha256": "260e07c99456abe590046be49b8053cf263557e7460337f00070de1adfd0f8f2",
+      "size": 71307,
       "requiredOn": "ClientAndServer"
     },
     {
@@ -63,6 +63,17 @@
       "url": "https://github.com/karlockhart/synn-mods/releases/download/corekeeper-Nyx-v1.1.0/Nyx-1.1.0.zip",
       "sha256": "941c839c1fe6903446047a4af953c6431eaa023f3603de4aca6c24deb5d44300",
       "size": 1125473,
+      "requiredOn": "ClientAndServer",
+      "dependencies": ["CompanionWorkbench"]
+    },
+    {
+      "id": "BlackSteve",
+      "name": "Black Steve",
+      "description": "A tiny black cat with green eyes who lives in Black Steve's Collar (crafted at the Companion Workbench) and follows you around with a soft green glow. He fights as a cat; from level 5 he turns into a spectral black panther with eye lasers and spectral slashes, and from level 10 into a dark spectral lion with crystals woven into his mane. Out of combat he's always the little cat again. Needs Companion Workbench.",
+      "version": "1.0.0",
+      "url": "",
+      "sha256": "",
+      "size": 0,
       "requiredOn": "ClientAndServer",
       "dependencies": ["CompanionWorkbench"]
     }
