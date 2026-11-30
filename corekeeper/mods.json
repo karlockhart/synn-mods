@@ -71,9 +71,9 @@
       "name": "Black Steve",
       "description": "A tiny black cat with green eyes who lives in Black Steve's Collar (crafted at the Companion Workbench) and follows you around with a soft green glow. He fights as a cat; from level 5 he turns into a spectral black panther with eye lasers and spectral slashes, and from level 10 into a dark spectral lion with crystals woven into his mane. Out of combat he's always the little cat again. Needs Companion Workbench.",
       "version": "1.0.0",
-      "url": "",
-      "sha256": "",
-      "size": 0,
+      "url": "https://github.com/karlockhart/synn-mods/releases/download/corekeeper-BlackSteve-v1.0.0/BlackSteve-1.0.0.zip",
+      "sha256": "220098de3cb6a9720cd8dd47bb5ffe43aabc4457a016317ec225dd55d9cf742b",
+      "size": 229386,
       "requiredOn": "ClientAndServer",
       "dependencies": ["CompanionWorkbench"]
     }
